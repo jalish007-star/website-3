@@ -8,13 +8,15 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
         integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
         crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
     <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
 </head>
 
 <body>
     <!-- HEADER PART -->
     <header>
-        <nav class="nabvar flex between wrapper">
+        <nav class="navbar flex between wrapper">
             <a href="#" class="logo">JFC</a>
 
 
@@ -43,7 +45,7 @@
                 </a>
 
                 <a href="#" class="btn">
-                    Sing in
+                    Sign in
                     &nbsp;
                     <i class="fa-solid fa-arrow-right-from-bracket"></i>
                 </a>
@@ -74,7 +76,7 @@
                 </li>
                 <li>
                     <a href="#" class="btn">
-                        Sing in
+                        Sign in
                         &nbsp;
                         <i class="fa-solid fa-arrow-right-from-bracket"></i>
                     </a>
@@ -183,16 +185,113 @@
         </section>
 
         <section>
-            <div class="wrapper p-top flex">
-                <div class="images-container">
+            <div class="wrapper p-top flex gap-3">
+                <div class="image-container">
                     <img src="images/delivery-boy-with-phone.png">
                 </div>
 
                 <div class="content">
                     <h5>Our reviews</h5>
                     <h2>What they say?</h2>
+
+                    <div class="review-container">
+                        
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper mt-4">
+                            <div class="swiper-slide">
+                                <div class="flex gap-2">
+                                    <div class="profile">
+                                        <img src="images/profile1.jpeg">
+                                    </div>
+                                    <div>
+                                        <h4>Zoro</h4>
+                                        <div class="mt-half">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="para">
+                                    The food is good.JFC is the best.
+                                </p>
+                            </div>
+
+                                    <div class="swiper-slide">
+                                <div class="flex gap-2">
+                                    <div class="profile">
+                                        <img src="images/profile2.jpeg">
+                                    </div>
+                                    <div>
+                                        <h4>Sophia</h4>
+                                        <div class="mt-half">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="para">
+                                    Fresh food.
+                                </p>
+                            </div>
+
+                                    <div class="swiper-slide">
+                                <div class="flex gap-2">
+                                    <div class="profile">
+                                        <img src="images/profile3.jpeg">
+                                    </div>
+                                    <div>
+                                        <h4>Olivia</h4>
+                                        <div class="mt-half">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="para">
+                                   Delicious food.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex between">
+                            <a href="#" class="arrow" id="prev">
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </a>
+                             <a href="#" class="arrow" id="next">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    </div>
+
+
+
                 </div>
 
+            </div>
+        </section>
+
+        <section>
+            <div class="wrapper p-top">
+                <div class="app-container">
+                    <div class="app-image">
+                    <img src="images/mobile-app.png">
+                </div>
+
+                <div class="content">
+                    <h5>Our Application</h5>
+                    <h2>Simple Way To Order Your Food</h2>
+                    <P class="para">
+                        Get your food delivery quickly.
+                    </P>
+                    <a href="#" class="btn">Get The App</a>
+                </div>
+                </div>
             </div>
         </section>
 
@@ -202,6 +301,12 @@
     <footer>
 
     </footer>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 </body>
 
 </html>
