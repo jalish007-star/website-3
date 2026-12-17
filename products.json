@@ -2,49 +2,49 @@
     {
         "id": 1,
         "name": "Double Beef Burger",
-        "price": "350TK",
+        "price": "350 TK",
         "image": "images/burger.png"
     },
     {
         "id": 2,
         "name": "Veggie Pizza",
-        "price": "480TK",
+        "price": "470 TK",
         "image": "images/pizza.png"
     },
     {
         "id": 3,
         "name": "Fried Chicken",
-        "price": "180TK",
+        "price": "280 TK",
         "image": "images/fried-chicken.png"
     },
     {
         "id": 4,
         "name": "Chicken Roll",
-        "price": "140TK",
+        "price": "220 TK",
         "image": "images/chicken-roll.png"
     },
     {
         "id": 5,
         "name": "Sub Sandwich",
-        "price": "150TK",
+        "price": "210 TK",
         "image": "images/sandwich.png"
     },
     {
         "id": 6,
         "name": "Chicken Lasagna",
-        "price": "200TK",
+        "price": "320 TK",
         "image": "images/lasagna.png"
     },
     {
         "id": 7,
         "name": "Italian Spaghetti",
-        "price": "370TK",
+        "price": "440 TK",
         "image": "images/spaghetti.png"
     },
     {
         "id": 8,
         "name": "Spring Roll",
-        "price": "260TK",
+        "price": "190 TK",
         "image": "images/spring-roll.png"
     }
 ]
